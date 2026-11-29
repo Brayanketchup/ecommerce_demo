@@ -2,7 +2,7 @@ export const TopsData = [
     {
         id: 1,
         tittle: "Vertical Striped Shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A green button-up shirt with vertical stripes and a band collar. Light enough for warm days and neat enough to dress up.",
         size: ["S", "M", "L", "XL"],
         price: 49.99,
         image: "/shirt1.png",
@@ -16,7 +16,7 @@ export const TopsData = [
     {
         id: 2,
         tittle: "T-shirt with Tape Details",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A black crew-neck T-shirt with tape details on the sleeves. Easy to wear with jeans or shorts.",
         size: ["S", "M", "L", "XL"],
         price: 39.99,
         image: "/shirt2.png",
@@ -30,7 +30,7 @@ export const TopsData = [
     {
         id: 3,
         tittle: "Courage Graphic T-shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "An orange T-shirt with a bold graphic across the chest. A bright piece for casual days.",
         size: ["S", "M", "L", "XL"],
         price: 49.99,
         image: "/shirt3.png",
@@ -44,7 +44,7 @@ export const TopsData = [
     {
         id: 4,
         tittle: "Checkered Shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A red and navy checkered shirt with long sleeves and a classic collar. Wear it buttoned or open over a T-shirt.",
         size: ["S", "M", "L", "XL"],
         price: 29.99,
         image: "/shirt4.png",
@@ -58,7 +58,7 @@ export const TopsData = [
     {
         id: 5,
         tittle: "Sleeve Striped T-shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "An orange T-shirt with thin stripes and contrast black sleeves. A sporty look for every day.",
         size: ["S", "M", "L", "XL"],
         price: 39.99,
         image: "/shirt5.png",
@@ -72,7 +72,7 @@ export const TopsData = [
     {
         id: 6,
         tittle: "One Life Graphic T-shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "An olive green T-shirt with a printed graphic on the chest. Relaxed and simple to match.",
         size: ["S", "M", "L", "XL"],
         price: 39.99,
         image: "/shirt6.png",
@@ -86,7 +86,7 @@ export const TopsData = [
     {
         id: 7,
         tittle: "Polo with Contrast Trims",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A blue polo with contrast trims at the collar and shoulders. Smart without being formal.",
         size: ["S", "M", "L", "XL"],
         price: 49.99,
         image: "/shirt7.png",
@@ -100,7 +100,7 @@ export const TopsData = [
     {
         id: 8,
         tittle: "Gradient Graphic T-shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A white T-shirt with a colorful gradient graphic. Pairs well with plain jeans.",
         size: ["S", "M", "L", "XL"],
         price: 49.99,
         image: "/shirt8.png",
@@ -114,7 +114,7 @@ export const TopsData = [
     {
         id: 9,
         tittle: "Polo with Tipping Details",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A pink polo with tipping details on the collar and sleeves. A soft color for a casual outfit.",
         size: ["S", "M", "L", "XL"],
         price: 49.99,
         image: "/shirt9.png",
@@ -128,7 +128,7 @@ export const TopsData = [
     {
         id: 10,
         tittle: "Black Striped T-shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A white T-shirt with black stripes and contrast black sleeves. Simple and easy to combine.",
         size: ["S", "M", "L", "XL"],
         price: 59.99,
         image: "/shirt10.png",

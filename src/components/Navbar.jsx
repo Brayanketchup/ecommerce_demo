@@ -76,7 +76,7 @@ export const Navbar = () => {
       {/* deskotp version */}
       <nav className='lg:flex hidden w-full gap-10 items-center text-sm px-10 py-5 '>
         <div className='inline-flex' >
-          <h1 className='text-3xl font-extrabold' >LOGO.CO</h1>
+          <h1 className='text-2xl sm:text-3xl font-extrabold whitespace-nowrap' >DEMO SHOP</h1>
         </div>
 
         <div className='flex flex-row gap-15 px-5 w-full items-center justify-center' >
@@ -116,7 +116,7 @@ export const Navbar = () => {
       {/* tablet */}
       <nav className='md:flex hidden lg:hidden w-full gap-10 items-center text-sm px-10 py-5 bg-white '>
         <div className='inline-flex' >
-          <h1 className='text-3xl font-extrabold' >LOGO.CO</h1>
+          <h1 className='text-2xl sm:text-3xl font-extrabold whitespace-nowrap' >DEMO SHOP</h1>
         </div>
         <div className='flex flex-row h-7 gap-10 px-5 w-full items-center justify-center z-10' >
           <ul className='flex flex-row gap-3 text-normal'>
@@ -166,7 +166,7 @@ export const Navbar = () => {
           <div className={`content-none rounded-b-full bg-black h-[2px] w-[7px]  duration-800 transition-transform self-end ${hamburgerIsOpen ? 'rotate-45 -translate-y-[3px] -translate-x-[1px] ' : ''} `} />
         </button>
         <div className='inline-flex' >
-          <h1 className='text-3xl font-extrabold' >LOGO.CO</h1>
+          <h1 className='text-2xl sm:text-3xl font-extrabold whitespace-nowrap' >DEMO SHOP</h1>
         </div>
 
         <div className='flex flex-row relative'>

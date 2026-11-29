@@ -2,7 +2,6 @@ import React from 'react'
 import { Hero, BrowseCategories, BrandsCarousel, ReviewsCarousel } from '../components'
 import { CategoryDisplay } from '../minicomponents'
 import { NewArrivals, TopSelling } from '../constants'
-import { calvin_klein, gucci, prada, versace, zara, } from '../assets';
 
 
 

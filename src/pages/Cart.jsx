@@ -66,7 +66,7 @@ export const Cart = () => {
                         ))
 
                     ) : (
-                        <h6 className=''>Theres nothing on your cart yet</h6>
+                        <h6 className=''>There&apos;s nothing in your cart yet</h6>
                     )
                     }
                 </div>

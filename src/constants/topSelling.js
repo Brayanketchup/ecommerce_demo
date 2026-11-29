@@ -4,7 +4,7 @@ export const TopSelling = [
     {
         id: 1,
         tittle: "Vertical Striped Shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A green button-up shirt with vertical stripes and a band collar. Light enough for warm days and neat enough to dress up.",
         size: ["S", "M", "L", "XL"],
         price: 49.99,
         image: "/shirt1.png",
@@ -18,7 +18,7 @@ export const TopSelling = [
     {
         id: 4,
         tittle: "Checkered Shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A red and navy checkered shirt with long sleeves and a classic collar. Wear it buttoned or open over a T-shirt.",
         size: ["S", "M", "L", "XL"],
         price: 29.99,
         image: "/shirt4.png",
@@ -32,7 +32,7 @@ export const TopSelling = [
     {
         id: 8,
         tittle: "Gradient Graphic T-shirt",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A white T-shirt with a colorful gradient graphic. Pairs well with plain jeans.",
         size: ["S", "M", "L", "XL"],
         price: 49.99,
         image: "/shirt8.png",
@@ -46,7 +46,7 @@ export const TopSelling = [
     {
         id: 9,
         tittle: "Polo with Tipping Details",
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "A pink polo with tipping details on the collar and sleeves. A soft color for a casual outfit.",
         size: ["S", "M", "L", "XL"],
         price: 49.99,
         image: "/shirt9.png",
@@ -61,7 +61,7 @@ export const TopSelling = [
         id: 12,
         tittle: "Faded Skinny Jeans",
         size: ["S", "M", "L"],
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "Faded black jeans with a skinny fit. Dark enough to dress up with a shirt.",
         price: 49.99,
         image: "/jeans2.png",
         category: ["jeans", "top selling", "casual"],
@@ -75,7 +75,7 @@ export const TopSelling = [
         id: 13,
         tittle: "Loose Fit Bermuda Shorts",
         size: ["S", "M", "L"],
-        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi mollitia, praesentium corporis omnis non rerum nobis eos dicta, laborum",
+        description: "Blue Bermuda shorts with a loose fit. Comfortable for warm days.",
         price: 29.99,
         image: "/shorts1.png",
         category: ["new arrival", "shorts", "top selling", "casual"],
